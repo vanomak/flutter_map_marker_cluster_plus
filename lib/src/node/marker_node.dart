@@ -31,7 +31,7 @@ class MarkerNode extends MarkerOrClusterNode implements Marker {
   Alignment? get alignment => marker.alignment;
 
   @override
-  final BoxConstraints? useDimensionsInMeters;
+  final BoxConstraints? useDimensionsInMeters = null;
 
   @override
   Offset pixelBounds(MapCamera map) {
